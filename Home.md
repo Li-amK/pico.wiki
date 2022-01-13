@@ -6,7 +6,7 @@ Find your Favorite Payload from the list and copy its contents into the `payload
 * [Rickroll](https://github.com/Li-amK/pico/wiki/Rickroll)
 * [Fake Update Screen](https://github.com/Li-amK/pico/wiki/Fake-Update-Screen)
 * [Disable Windows Defender](https://github.com/Li-amK/pico/wiki/Disable-Windows-Defender)
-* Download & Change Wallpaper 
+* [Download & Change Wallpaper](https://github.com/Li-amK/pico/wiki/Change-Desktop-Background)
 
 ### Target: OSX
 * Capturer iMessage
