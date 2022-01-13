@@ -2,7 +2,7 @@ Welcome to the pico wiki!
 
 Find your Favorite Payload from the list and copy its contents into the `payload.dd` file.
 
-You can also find all the payloads as .dd files in the Payloads folder in this Repository. Don't forget to rename to `payload.dd`!
+You can also find all the payloads as .dd files in the [Payloads folder](https://github.com/Li-amK/pico/tree/main/Payloads) in this Repository. Don't forget to rename to `payload.dd`!
 
 ### Target: Windowes 10:
 * [Rickroll](https://github.com/Li-amK/pico/wiki/Rickroll)
