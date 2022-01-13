@@ -1,0 +1,7 @@
+```
+DELAY 3000
+GUI r
+DELAY 500
+STRING iexplore -k https://zhangsixiang.gitee.io/windowsupdateprankbyfediafedia/win8/index.html
+ENTER
+```
