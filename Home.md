@@ -15,4 +15,4 @@ You can also find all the payloads as .dd files in the Payloads folder in this R
 * [Local DNS Poisoning](https://github.com/Li-amK/pico/wiki/DNS-Poisoning)
 
 ### Target: Android
-* Android 5.x Lockscreen
+* [Android 5.x Lockscreen](https://github.com/Li-amK/pico/wiki/5.x-Lockscreen-Bypass)
