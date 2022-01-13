@@ -1,4 +1,4 @@
-**Windows 10**
+# Windows 10
 * [Rickroll](https://github.com/Li-amK/pico/wiki/Rickroll)
 * [Fake Update Screen](https://github.com/Li-amK/pico/wiki/Fake-Update-Screen)
 * [Disable Windows Defender](https://github.com/Li-amK/pico/wiki/Disable-Windows-Defender)
